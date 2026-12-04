@@ -1,0 +1,3 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>transfer</title></head><body><p id="s">loading…</p><script>
+(async()=>{const t=window.opener||window.parent;const out=[];for(const i of [1,2,3,4,5]){const b=await (await fetch('../screenshots/0'+i+'.png')).blob();out.push(b);}t.postMessage({lbShots:out},'https://appstoreconnect.apple.com');document.getElementById('s').textContent='sent '+out.length;})();
+</script></body></html>
